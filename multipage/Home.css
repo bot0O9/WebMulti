@@ -1,0 +1,88 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.header{
+    background: linear-gradient(to right, rgb(82, 82, 103), rgb(14, 31, 41));
+    padding: 31px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 90px;
+    padding-right: 90px;
+}
+
+.mainIcon{
+    height: 60px;
+    width: 60px;
+}
+
+.navBar{
+    font-size: 25px;
+}
+
+.container{
+    padding: 60px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 0.2fr));
+    gap: 40px;
+}
+
+.card{
+     border: 2px solid rgb(230, 228, 228);  
+    border-radius: 10px;      
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2); 
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 370px;          
+   
+    
+}
+
+.cardImg{
+    border: 2px solid rgb(230, 228, 228);  
+   border-radius: 10px 10px 0 0;
+   height: 55%;
+}
+
+.metaData{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-left: 20px;
+    padding-right: 20px;
+    color: rgb(87, 82, 75);
+    font-weight: bold;
+}
+
+.category{
+    margin-left: 14px;
+    padding-left: 8px;
+    padding: 6px;
+    max-width: 25%;
+    text-align: center;
+    border-radius: 35px;
+    font-size: small;
+    background-color: azure;
+    font-weight: bold;
+
+    border: 2px solid rgb(23, 23, 31);
+}
+
+.title{
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.desc{
+     padding-left: 10px;
+    padding-right: 10px;
+    text-overflow:ellipsis;
+    overflow: hidden;
+    
+}
+
